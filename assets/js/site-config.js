@@ -1,7 +1,7 @@
 /* PICKLOVE: Us site settings. Edit these, no build step needed. */
 window.PICKLOVE_SITE = {
   DOMAIN: "pickloveus.com",
-  SUPPORT_EMAIL: "support@pickloveus.com",   // TODO: mailbox not set up yet
+  SUPPORT_EMAIL: "support@pickloveus.com",   // forwards via Porkbun
   APP_STORE_URL: "",  // TODO: "https://apps.apple.com/app/id6831194490" once the app is live
   PLAY_URL: ""        // TODO: "https://play.google.com/store/apps/details?id=com.picklove.us" once the app is live
 };
